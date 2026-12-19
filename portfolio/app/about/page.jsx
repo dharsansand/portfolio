@@ -3,7 +3,7 @@ import AboutClient from "./AboutClient";
 export const metadata = {
   title: "About Me — Dharsan S | Biography & Career Journey",
   description:
-    "Dharsan About Me: Read the background, professional journey, education at Anna University, and engineering experience of Dharsan S.",
+    "Discover the background, career journey, Anna University education, and Full Stack MERN engineering experience of Dharsan S across enterprise systems.",
   keywords: [
     "About me Dharsan",
     "Dharsan About Me",
@@ -19,7 +19,7 @@ export const metadata = {
   openGraph: {
     title: "About Me — Dharsan S | Story, Background & Career",
     description:
-      "Learn about Dharsan S — professional roadmap, engineering background, and career achievements.",
+      "Discover the background, career journey, Anna University education, and Full Stack MERN engineering experience of Dharsan S across enterprise systems.",
     url: "https://dharsanportfolio.vercel.app/about/",
     type: "profile",
     images: [

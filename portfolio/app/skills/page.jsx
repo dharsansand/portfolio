@@ -3,7 +3,7 @@ import SkillsClient from "./SkillClient";
 export const metadata = {
   title: "Technical Skills & Tech Stack | Dharsan S - MERN Developer",
   description:
-    "Explore the technical skills and tech stack of Dharsan S: React.js, Next.js, Node.js, Express, MongoDB, MySQL, Redux Toolkit, ERP/CRM architecture, and REST APIs.",
+    "Explore the skills & tech stack of Dharsan S: React.js, Next.js, Node.js, Express, MongoDB, MySQL, Redux Toolkit, ERP/CRM architecture, and REST APIs.", // 150 characters
   keywords: [
     "Dharsan Skills",
     "MERN Stack Skills",

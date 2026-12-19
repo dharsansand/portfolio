@@ -16,11 +16,11 @@ const geistMono = Geist_Mono({
 export const metadata = {
   metadataBase: new URL("https://dharsanportfolio.vercel.app"),
   title: {
-    default: "Dharsan S | Full Stack Developer",
+    default: "Dharsan S | Full Stack Developer & Web Engineering", // 50 characters
     template: "%s | Dharsan S",
   },
   description:
-    "Official portfolio of Dharsan S, a Full Stack MERN Developer specializing in enterprise ERP/CRM web applications and scalable software solutions.",
+    "Official portfolio of Dharsan S, a Full Stack MERN Developer specializing in enterprise ERP/CRM web applications and scalable software solutions.", // 145 characters
   authors: [{ name: "Dharsan S", url: "https://dharsanportfolio.vercel.app/" }],
   creator: "Dharsan S",
   robots: {

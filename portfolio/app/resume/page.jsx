@@ -3,7 +3,7 @@ import ResumeClient from "./ResumClient";
 export const metadata = {
   title: "Resume & Credentials | Dharsan S - Full Stack Developer",
   description:
-    "View and download the official curriculum vitae of Dharsan S. Full Stack Developer (MERN) specializing in React.js, Next.js, Node.js, Express, MongoDB, and enterprise ERP/CRM solutions.",
+    "View and download Dharsan S's official resume: Full Stack MERN Developer skilled in React.js, Next.js, Node.js, Express, MongoDB & enterprise ERP/CRM.", // 150 characters
   keywords: [
     "Dharsan S Resume",
     "Dharsan CV",
@@ -22,9 +22,9 @@ export const metadata = {
     canonical: "https://dharsanportfolio.vercel.app/resume/",
   },
   openGraph: {
-    title: "Curriculum Vitae | Dharsan S - Full Stack Developer",
+    title: "Resume — Full Stack & MERN Credentials | Dharsan S",
     description:
-      "Explore the professional experience, technical skills, and credentials of Dharsan S. Available for full-time roles and engineering consultations.",
+      "View and download Dharsan S's official resume: Full Stack MERN Developer skilled in React.js, Next.js, Node.js, Express, MongoDB & enterprise ERP/CRM.",
     url: "https://dharsanportfolio.vercel.app/resume/",
     type: "profile",
     images: [
@@ -52,7 +52,7 @@ export default function ResumePage() {
       telephone: "+919384428585",
       url: "https://dharsanportfolio.vercel.app/",
       sameAs: [
-          "https://www.linkedin.com/in/dharsan-full-stack-developer/",
+        "https://www.linkedin.com/in/dharsan-full-stack-developer/",
         "https://github.com/dharsansand",
         "https://instagram.com/dharsan._.27",
       ],

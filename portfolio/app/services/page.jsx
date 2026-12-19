@@ -1,9 +1,9 @@
 import ServicesClient from "./servicesClient";
 
 export const metadata = {
-  title: "Engineering Services & Solutions | Dharsan S - Full-Stack Developer",
+  title: "Full-Stack Engineering & ERP Solutions", // Renders as 50 chars with "| Dharsan S"
   description:
-    "Explore engineering and development services offered by Dharsan S: Custom ERP & CRM Development, MERN Full-Stack Web Apps, MongoDB Database Optimization, Process Automation, REST APIs, and Enterprise RBAC Security.",
+    "Services by Dharsan S: Custom ERP & CRM, MERN stack apps, MongoDB optimization, process automation, REST APIs, and enterprise RBAC security solutions.",
   keywords: [
     "Dharsan Services",
     "Custom ERP Development",
@@ -23,7 +23,7 @@ export const metadata = {
   openGraph: {
     title: "Specialized Engineering Services | Dharsan S",
     description:
-      "Enterprise software architecture, full-stack web applications, process automation, and database optimization services by Dharsan S.",
+      "Services by Dharsan S: Custom ERP & CRM, MERN stack apps, MongoDB optimization, process automation, REST APIs, and enterprise RBAC security solutions.",
     url: "https://dharsanportfolio.vercel.app/services/",
     type: "website",
     images: [
@@ -43,7 +43,8 @@ export default function Page() {
     "@type": "ProfessionalService",
     name: "Dharsan S - Engineering & Full-Stack Development Services",
     url: "https://dharsanportfolio.vercel.app/services/",
-    image: "https://i.pinimg.com/736x/e9/f9/9b/e9f99b387ccdc8fe05554f9cc5508d8d.jpg",
+    image:
+      "https://i.pinimg.com/736x/e9/f9/9b/e9f99b387ccdc8fe05554f9cc5508d8d.jpg",
     priceRange: "$$",
     telephone: "+919384428585",
     description: "Dharsan S - MERN Stack Developer based in Coimbatore.",

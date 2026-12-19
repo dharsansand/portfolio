@@ -3,7 +3,7 @@ import ProjectsClient from "./ProjectsClient";
 export const metadata = {
   title: "Featured Projects & Portfolio | Dharsan S - MERN Developer",
   description:
-    "Explore featured projects built by Dharsan S: Enterprise ERP/CRM platforms, Automated Payroll engines, Real-time dashboards, and full-stack web applications using React, Next.js, Node.js, and MongoDB.",
+    "Discover projects by Dharsan S: ERP/CRM platforms, Payroll engines, real-time dashboards, and full-stack apps using React, Next.js, Node.js & MongoDB.", // 150 characters
   keywords: [
     "Dharsan Projects",
     "MERN Stack Projects",
