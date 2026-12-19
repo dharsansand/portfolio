@@ -14,13 +14,13 @@ export const metadata = {
     "Dharsan education Dr NGP IT",
   ],
   alternates: {
-    canonical: "https://dharsanportfolio.vercel.app/about",
+    canonical: "https://dharsanportfolio.vercel.app/about/",
   },
   openGraph: {
     title: "About Me — Dharsan S | Story, Background & Career",
     description:
       "Learn about Dharsan S — professional roadmap, engineering background, and career achievements.",
-    url: "https://dharsanportfolio.vercel.app/about",
+    url: "https://dharsanportfolio.vercel.app/about/",
     type: "profile",
     images: [
       {
@@ -41,7 +41,7 @@ export default function Page() {
       "@type": "Person",
       name: "Dharsan S",
       alternateName: ["Dharsan", "Dharsan Developer"],
-      url: "https://dharsanportfolio.vercel.app/about",
+      url: "https://dharsanportfolio.vercel.app/about/",
       description: "Dharsan S - MERN Stack Developer based in Coimbatore.",
       sameAs: [
         "https://www.linkedin.com/in/dharsan-full-stack-developer/",

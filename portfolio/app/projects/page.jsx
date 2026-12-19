@@ -15,13 +15,13 @@ export const metadata = {
     "Puppeteer Automation Projects",
   ],
   alternates: {
-    canonical: "https://dharsanportfolio.vercel.app/projects",
+    canonical: "https://dharsanportfolio.vercel.app/projects/",
   },
   openGraph: {
     title: "Featured Projects & Portfolio | Dharsan S",
     description:
       "Showcasing enterprise platforms, automated systems, and high-performance full-stack web apps built by Dharsan S.",
-    url: "https://dharsanportfolio.vercel.app/projects",
+    url: "https://dharsanportfolio.vercel.app/projects/",
     type: "website",
   },
 };
@@ -31,7 +31,7 @@ export default function Page() {
     "@context": "https://schema.org",
     "@type": "CollectionPage",
     name: "Dharsan S - Featured Projects & Portfolio",
-    url: "https://dharsanportfolio.vercel.app/projects",
+    url: "https://dharsanportfolio.vercel.app/projects/",
     description:
       "Curated portfolio of enterprise ERP/CRM systems, real-time dashboards, automated microservices, and web applications built with the MERN stack.",
     mainEntity: {

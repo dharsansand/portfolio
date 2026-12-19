@@ -18,13 +18,13 @@ export const metadata = {
     "Enterprise RBAC Security",
   ],
   alternates: {
-    canonical: "https://dharsanportfolio.vercel.app/services",
+    canonical: "https://dharsanportfolio.vercel.app/services/",
   },
   openGraph: {
     title: "Specialized Engineering Services | Dharsan S",
     description:
       "Enterprise software architecture, full-stack web applications, process automation, and database optimization services by Dharsan S.",
-    url: "https://dharsanportfolio.vercel.app/services",
+    url: "https://dharsanportfolio.vercel.app/services/",
     type: "website",
     images: [
       {
@@ -42,7 +42,7 @@ export default function Page() {
     "@context": "https://schema.org",
     "@type": "ProfessionalService",
     name: "Dharsan S - Engineering & Full-Stack Development Services",
-    url: "https://dharsanportfolio.vercel.app/services",
+    url: "https://dharsanportfolio.vercel.app/services/",
     image: "https://i.pinimg.com/736x/e9/f9/9b/e9f99b387ccdc8fe05554f9cc5508d8d.jpg",
     priceRange: "$$",
     telephone: "+919384428585",
@@ -68,7 +68,7 @@ export default function Page() {
       "@id": "https://dharsanportfolio.vercel.app/#person",
       name: "Dharsan S",
       jobTitle: "MERN Stack Developer & System Architect",
-      url: "https://dharsanportfolio.vercel.app",
+      url: "https://dharsanportfolio.vercel.app/",
       sameAs: [
         "https://www.linkedin.com/in/dharsan-full-stack-developer/",
         "https://github.com/dharsansand",

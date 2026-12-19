@@ -15,13 +15,13 @@ export const metadata = {
     "Web Developer Consultation",
   ],
   alternates: {
-    canonical: "https://dharsanportfolio.vercel.app/contact",
+    canonical: "https://dharsanportfolio.vercel.app/contact/",
   },
   openGraph: {
     title: "Contact Dharsan S | Hire Full Stack & MERN Developer",
     description:
       "Available for freelance projects & full-time roles. Get in touch with Dharsan S directly via email, phone, or inquiry form.",
-    url: "https://dharsanportfolio.vercel.app/contact",
+    url: "https://dharsanportfolio.vercel.app/contact/",
     type: "website",
   },
 };
@@ -32,7 +32,7 @@ export default function Page() {
     "@context": "https://schema.org",
     "@type": "ContactPage",
     name: "Contact Dharsan S",
-    url: "https://dharsanportfolio.vercel.app/contact",
+    url: "https://dharsanportfolio.vercel.app/contact/",
     mainEntity: {
       "@type": "Person",
       name: "Dharsan S",

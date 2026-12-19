@@ -130,7 +130,7 @@ export default function Banner() {
             <button className="hire-btn" onClick={() => scrollToSection("Contact")}>
               HIRE ME <FiArrowUpRight />
             </button>
-       <Link href="/resume" style={{ textDecoration: "none" }}>
+       <Link href="/resume/" style={{ textDecoration: "none" }}>
   <button className="resume-btn">
     <FiEye /> RESUME
   </button>

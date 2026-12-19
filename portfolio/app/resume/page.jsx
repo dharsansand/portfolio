@@ -19,13 +19,13 @@ export const metadata = {
     "Dharsan Credentials",
   ],
   alternates: {
-    canonical: "https://dharsanportfolio.vercel.app/resume",
+    canonical: "https://dharsanportfolio.vercel.app/resume/",
   },
   openGraph: {
     title: "Curriculum Vitae | Dharsan S - Full Stack Developer",
     description:
       "Explore the professional experience, technical skills, and credentials of Dharsan S. Available for full-time roles and engineering consultations.",
-    url: "https://dharsanportfolio.vercel.app/resume",
+    url: "https://dharsanportfolio.vercel.app/resume/",
     type: "profile",
     images: [
       {
@@ -43,14 +43,14 @@ export default function ResumePage() {
     "@context": "https://schema.org",
     "@type": "ProfilePage",
     name: "Dharsan S - Resume & Credentials",
-    url: "https://dharsanportfolio.vercel.app/resume",
+    url: "https://dharsanportfolio.vercel.app/resume/",
     mainEntity: {
       "@type": "Person",
       name: "Dharsan S",
       jobTitle: "Full Stack Developer (MERN)",
       email: "dharsansand@gmail.com",
       telephone: "+919384428585",
-      url: "https://dharsanportfolio.vercel.app",
+      url: "https://dharsanportfolio.vercel.app/",
       sameAs: [
           "https://www.linkedin.com/in/dharsan-full-stack-developer/",
         "https://github.com/dharsansand",

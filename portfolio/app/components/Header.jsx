@@ -26,25 +26,22 @@ export default function Header() {
 
   // Update active state based on current URL
   useEffect(() => {
-    if (pathname === '/about') {
+    const currentPath = pathname === '/' ? '/' : pathname?.replace(/\/$/, '');
+    if (currentPath === '/about') {
       setActive("About");
     }
-    if(pathname === '/contact'){
+    if (currentPath === '/contact') {
       setActive("Contact");
- }
-   if(pathname === '/skills'){
+    }
+    if (currentPath === '/skills') {
       setActive("Skills");
- }
-    if(pathname === '/projects'){
+    }
+    if (currentPath === '/projects') {
       setActive("Projects");
- }
- if(pathname === '/services'){
+    }
+    if (currentPath === '/services') {
       setActive("Services");
- }
- 
-
-    
-    else if (pathname === '/') {
+    } else if (currentPath === '/') {
       setActive("Home");
     }
   }, [pathname]);
@@ -54,23 +51,23 @@ export default function Header() {
 
     // 1. If clicking "About", always go to the About Page
     if (itemName === "About") {
-      router.push('/about');
+      router.push('/about/');
       return;
     }
-   if (itemName === "Contact") {
-      router.push('/contact');
+    if (itemName === "Contact") {
+      router.push('/contact/');
       return;
     }
-     if (itemName === "Skills") {
-      router.push('/skills');
+    if (itemName === "Skills") {
+      router.push('/skills/');
       return;
     }
     if (itemName === "Projects") {
-      router.push('/projects');
+      router.push('/projects/');
       return;
     }
     if (itemName === "Services") {
-      router.push('/services');
+      router.push('/services/');
       return;
     }
 

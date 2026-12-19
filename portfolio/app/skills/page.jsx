@@ -15,13 +15,13 @@ export const metadata = {
     "Next js Developer Skills",
   ],
   alternates: {
-    canonical: "https://dharsanportfolio.vercel.app/skills",
+    canonical: "https://dharsanportfolio.vercel.app/skills/",
   },
   openGraph: {
     title: "Technical Skills & Competencies | Dharsan S",
     description:
       "Comprehensive breakdown of frontend, backend, database, and system architecture expertise by Dharsan S.",
-    url: "https://dharsanportfolio.vercel.app/skills",
+    url: "https://dharsanportfolio.vercel.app/skills/",
     type: "website",
   },
 };
@@ -31,7 +31,7 @@ export default function Page() {
     "@context": "https://schema.org",
     "@type": "ItemPage",
     name: "Dharsan S - Technical Skills & Tech Stack",
-    url: "https://dharsanportfolio.vercel.app/skills",
+    url: "https://dharsanportfolio.vercel.app/skills/",
     description:
       "Core technical competencies including React, Next.js, Node.js, Express, MongoDB, and Enterprise Architecture.",
     mainEntity: {

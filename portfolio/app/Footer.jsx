@@ -8,6 +8,7 @@ import Link from 'next/link';
 
 export default function Footer() {
   const pathname = usePathname(); // <-- 2. Get current URL path
+  const currentPath = pathname === '/' ? '/' : pathname?.replace(/\/$/, '');
 
   const scrollToSection = (id) => {
     const element = document.getElementById(id);
@@ -69,34 +70,34 @@ export default function Footer() {
             <ul className="footer-links">
               {/* Active check for Home */}
               <li>
-                <Link href="/" className={pathname === '/' ? 'active' : ''}>
+                <Link href="/" className={currentPath === '/' ? 'active' : ''}>
                   Home
                 </Link>
               </li>
               {/* Active check for About */}
               <li>
-                <Link href="/about" className={pathname === '/about' ? 'active' : ''}>
+                <Link href="/about/" className={currentPath === '/about' ? 'active' : ''}>
                   About
                 </Link>
               </li>
               <li>
-                <Link href="/skills" className={pathname === '/skills' ? 'active' : ''}>
+                <Link href="/skills/" className={currentPath === '/skills' ? 'active' : ''}>
                   Skills
                 </Link>
               </li>
               <li>
-                <Link href="/projects" className={pathname === '/projects' ? 'active' : ''}>
+                <Link href="/projects/" className={currentPath === '/projects' ? 'active' : ''}>
                   Projects
                 </Link>
               </li>
             <li>
-                <Link href="/services" className={pathname === '/services' ? 'active' : ''}>
+                <Link href="/services/" className={currentPath === '/services' ? 'active' : ''}>
                   Services
                 </Link>
               </li>
               
                 <li>
-                <Link href="/contact" className={pathname === '/contact' ? 'active' : ''}>
+                <Link href="/contact/" className={currentPath === '/contact' ? 'active' : ''}>
                   Contact
                 </Link>
               </li>
