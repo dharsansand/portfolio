@@ -19,11 +19,31 @@ export const metadata = {
     default: "Dharsan S | Full Stack Developer",
     template: "%s | Dharsan S",
   },
-  description: "Official portfolio of Dharsan S — Full Stack Developer.",
-  authors: [{ name: "Dharsan S" }],
+  description:
+    "Official portfolio of Dharsan S, a Full Stack MERN Developer specializing in enterprise ERP/CRM web applications and scalable software solutions.",
+  authors: [{ name: "Dharsan S", url: "https://dharsanportfolio.vercel.app/" }],
   creator: "Dharsan S",
+  robots: {
+    index: true,
+    follow: true,
+    googleBot: {
+      index: true,
+      follow: true,
+      "max-video-preview": -1,
+      "max-image-preview": "large",
+      "max-snippet": -1,
+    },
+  },
   verification: {
     google: "K1vqH0sok45NvgA_Kv251M7vpPmHeC_M7r1aSIMazrY",
+  },
+  openGraph: {
+    siteName: "Dharsan S Portfolio",
+    locale: "en_US",
+    type: "website",
+  },
+  twitter: {
+    card: "summary_large_image",
   },
   icons: {
     icon: "/favicon.ico",
@@ -35,7 +55,9 @@ export const metadata = {
 export default function RootLayout({ children }) {
   return (
     <html lang="en" className="h-full">
-      <body className={`${geistSans.variable} ${geistMono.variable} antialiased`}>
+      <body
+        className={`${geistSans.variable} ${geistMono.variable} antialiased`}
+      >
         <Header />
         <main>{children}</main>
         <Footer />
